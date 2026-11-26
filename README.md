@@ -37,4 +37,5 @@ I turn LLM capabilities into practical software: coding assistants, MCP servers,
 ## 📫 Connect
 
 - GitHub: [@Ahmad-1276](https://github.com/Ahmad-1276)
+- LinkedIn: [Hafiz Ahmad Saeed](https://www.linkedin.com/in/hafiz-ahmad-saeed-14a240309)
 - Open to collaboration on AI tooling, developer experience, and automation.
