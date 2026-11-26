@@ -17,6 +17,21 @@ I turn LLM capabilities into practical software: coding assistants, MCP servers,
 | [AI Plagiarism Remover](https://github.com/Ahmad-1276/ai_plagiarism_remover) | Multi-agent rewriter that preserves meaning while producing original text. |
 | [Todo App](https://github.com/Ahmad-1276/todo-list-app) | Full-stack FastAPI + SQLAlchemy + JavaScript todo application. |
 
+## 🖥 System & hardware MCP servers
+
+Eight focused MCP servers that give agents read-only visibility into the machine they run on. Same install pattern, same response shape, graceful fallbacks when a platform tool is missing.
+
+| Server | What it exposes |
+| --- | --- |
+| [System Info](https://github.com/Ahmad-1276/system-info-mcp) | OS, CPU, memory, disks, uptime, logged-in users |
+| [Process Monitor](https://github.com/Ahmad-1276/process-monitor-mcp) | List, search, inspect, and safely terminate processes |
+| [Disk Usage](https://github.com/Ahmad-1276/disk-usage-mcp) | Partitions, usage, I/O counters, largest files/directories |
+| [Network Diagnostics](https://github.com/Ahmad-1276/network-diagnostics-mcp) | Interfaces, DNS lookups, ping, TCP port checks |
+| [Battery Health](https://github.com/Ahmad-1276/battery-health-mcp) | Battery status, health, power source, power profile |
+| [Thermal Monitor](https://github.com/Ahmad-1276/thermal-monitor-mcp) | Temperatures, fans, thermal zones, overheating checks |
+| [GPU Monitor](https://github.com/Ahmad-1276/gpu-monitor-mcp) | GPU inventory, utilization, VRAM, temperature, processes |
+| [Hardware Inventory](https://github.com/Ahmad-1276/hardware-inventory-mcp) | CPU, memory, storage, PCI, USB, motherboard |
+
 ## 🛠 Tech stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
